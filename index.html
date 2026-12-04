@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/tokens.css?v=20261027c">
-<link rel="stylesheet" href="css/site.css?v=20261112a">
+<link rel="stylesheet" href="css/site.css?v=20261204a">
 <!-- Seasonal theme: set THEME in js/theme.js --><script src="js/theme.js?v=20261103a"></script>
 <script>document.documentElement.classList.add('js');</script>
 <script type="module" src="js/jacaranda-tree.js?v=20261027c"></script>
@@ -35,6 +35,7 @@
   </a>
   <nav aria-label="Main" class="site-nav">
     <a href="security.html" class="nav-link">Security</a>
+    <a href="#files" class="nav-link">Files</a>
     <a href="#accessibility" class="nav-link">Accessibility</a>
     <a href="#privacy" class="nav-link">Privacy</a>
     <a href="faq.html" class="nav-link">FAQ</a>
@@ -78,22 +79,22 @@
         </div>
         <div class="deck">
           <div class="slide" data-caption="Runbooks, incident reviews and checklists side by side: Markdown with code, tables and checklists, organised the way your team works.">
-            <img src="images/screenshots/01-documents.webp?v=20261027c" alt="Documents view with a Kubernetes upgrade runbook open" width="1600" height="1000" decoding="async">
+            <img src="images/screenshots/01-documents.webp?v=20261204a" alt="Documents view with a Kubernetes upgrade runbook open" width="1600" height="1000" decoding="async">
           </div>
           <div class="slide" data-caption="Source on the left, a rendered document on the right: two panes, each with its own preview.">
-            <img src="images/screenshots/02-documents-split.webp?v=20261027c" alt="Split view with a runbook's Markdown source next to a rendered architecture document" width="1600" height="1000" decoding="async">
+            <img src="images/screenshots/02-documents-split.webp?v=20261204a" alt="Split view with a runbook's Markdown source next to a rendered architecture document" width="1600" height="1000" decoding="async">
           </div>
           <div class="slide" data-caption="Your Taskwarrior tasks with projects, priorities, due dates and urgency. Start a timer, annotate, filter.">
-            <img src="images/screenshots/05-tasks.webp?v=20261027c" alt="Taskwarrior tasks with projects, priorities and due dates" width="1600" height="1000" decoding="async">
+            <img src="images/screenshots/05-tasks.webp?v=20261204a" alt="Taskwarrior tasks with projects, priorities and due dates" width="1600" height="1000" decoding="async">
           </div>
           <div class="slide" data-caption="Plan the quarter on a board: tags, priorities, assignees and due dates on every card.">
-            <img src="images/screenshots/04-kanban.webp?v=20261027c" alt="Kanban board for a Q4 platform roadmap" width="1600" height="1000" decoding="async">
+            <img src="images/screenshots/04-kanban.webp?v=20261204a" alt="Kanban board for a Q4 platform roadmap" width="1600" height="1000" decoding="async">
           </div>
           <div class="slide" data-caption="Wire up checks and notifications on a canvas: HTTP requests, comparisons, branches and results.">
-            <img src="images/screenshots/06-workflow-builder.webp?v=20261027c" alt="Workflow builder with a health check, a condition and a webhook" width="1600" height="1000" decoding="async">
+            <img src="images/screenshots/06-workflow-builder.webp?v=20261204a" alt="Workflow builder with a health check, a condition and a webhook" width="1600" height="1000" decoding="async">
           </div>
           <div class="slide" data-caption="Ask Robin about a stuck rollout and get commands you can paste, with the provider you choose, including local models.">
-            <img src="images/screenshots/07-robin-chat.webp?v=20261027c" alt="Robin AI chat debugging a stuck Kubernetes rollout" width="1600" height="1000" decoding="async">
+            <img src="images/screenshots/07-robin-chat.webp?v=20261204a" alt="Robin AI chat debugging a stuck Kubernetes rollout" width="1600" height="1000" decoding="async">
           </div>
         </div>
         <div class="frame-foot">
@@ -112,16 +113,16 @@
         <div class="device-body">
         <div class="deck phone-deck">
           <div class="slide" data-caption="Read a runbook on the go.">
-            <img src="images/screenshots/phone-documents.webp?v=20261027c" alt="Runbook open in the reader on a phone" width="786" height="1704" decoding="async">
+            <img src="images/screenshots/phone-documents.webp?v=20261204a" alt="Runbook open in the reader on a phone" width="786" height="1704" decoding="async">
           </div>
           <div class="slide" data-caption="Check a workflow on your phone, edit it on desktop.">
-            <img src="images/screenshots/phone-workflow.webp?v=20261027c" alt="Read-only workflow with a health check and a branch on a phone" width="786" height="1704" decoding="async">
+            <img src="images/screenshots/phone-workflow.webp?v=20261204a" alt="Read-only workflow with a health check and a branch on a phone" width="786" height="1704" decoding="async">
           </div>
           <div class="slide" data-caption="The board, one column at a time.">
-            <img src="images/screenshots/phone-kanban.webp?v=20261027c" alt="Kanban board on a phone" width="786" height="1704" decoding="async">
+            <img src="images/screenshots/phone-kanban.webp?v=20261204a" alt="Kanban board on a phone" width="786" height="1704" decoding="async">
           </div>
           <div class="slide" data-caption="Your tasks with priorities, due dates and a timer.">
-            <img src="images/screenshots/phone-tasks.webp?v=20261027c" alt="Task list on a phone" width="786" height="1704" decoding="async">
+            <img src="images/screenshots/phone-tasks.webp?v=20261204a" alt="Task list on a phone" width="786" height="1704" decoding="async">
           </div>
         </div>
         <div class="frame-foot phone-foot">
@@ -210,37 +211,75 @@
   </div>
 </section>
 
-<section id="accessibility" class="a11y" aria-labelledby="a11y-title">
+<section id="files" class="feature" aria-labelledby="files-title">
   <div class="container reveal">
-    <div class="a11y-head">
-      <div class="a11y-intro">
+    <div class="feature-head">
+      <div class="feature-intro">
+        <p class="eyebrow">Files and running code</p>
+        <h2 class="section-title" id="files-title">Your files, and the code in them.</h2>
+        <p class="lead">Pick a folder on your computer and it appears in the sidebar beside Documents and Templates. Open any text or code file with syntax highlighting for 143 languages, completion and a language picker, and run it without leaving the app. Images, PDFs and audio open in their own viewers.</p>
+        <p class="feature-aside">In the desktop app only (macOS, Linux and Windows), not in the browser or on a phone. Files stays on your computer and is not synced; Documents keep syncing as before.</p>
+      </div>
+      <figure class="feature-shot feature-lead">
+        <a href="images/screenshots/files-code-run.webp?v=20261204a" target="_blank" rel="noopener"><img src="images/screenshots/files-code-run.webp?v=20261204a" alt="A Python script from the Files folder open in the code editor, with its output in the Run panel below and the interpreter shown in the status bar" width="1600" height="1000" loading="lazy" decoding="async"></a>
+        <figcaption><strong>Run panel.</strong> Run the open file with its interpreter (Python, shell, Node.js, Ruby, Go and more) and see the output under the editor. Choose the interpreter per file or per folder from the status bar.</figcaption>
+      </figure>
+    </div>
+
+    <div class="feature-grid feature-grid-2">
+      <figure class="feature-shot">
+        <a href="images/screenshots/run-code-block.webp?v=20261204a" target="_blank" rel="noopener"><img src="images/screenshots/run-code-block.webp?v=20261204a" alt="A runbook document with a Run button on its bash code block, and that block's output in the Run panel" width="1600" height="1000" loading="lazy" decoding="async"></a>
+        <figcaption><strong>Run code blocks.</strong> Runbooks and Markdown files get a Run button on their bash, sh, zsh, Python, JavaScript, TypeScript, Ruby, Perl, PHP, Go and PowerShell code blocks.</figcaption>
+      </figure>
+      <figure class="feature-shot">
+        <a href="images/screenshots/files-terminal.webp?v=20261204a" target="_blank" rel="noopener"><img src="images/screenshots/files-terminal.webp?v=20261204a" alt="The Run panel's Terminal tab: a shell in the project folder listing files and running two scripts" width="1600" height="1000" loading="lazy" decoding="async"></a>
+        <figcaption><strong>Terminal.</strong> An integrated terminal in the Run panel, opened in your folder.</figcaption>
+      </figure>
+      <figure class="feature-shot">
+        <a href="images/screenshots/files-pdf.webp?v=20261204a" target="_blank" rel="noopener"><img src="images/screenshots/files-pdf.webp?v=20261204a" alt="A three-page PDF from the Files folder in the built-in PDF viewer, with the page and zoom in the status bar" width="1600" height="1000" loading="lazy" decoding="async"></a>
+        <figcaption><strong>Viewers.</strong> PDFs, images and audio open in their own viewers. One status bar under each page now shows the cursor position, language, encoding, sync and the other indicators.</figcaption>
+      </figure>
+      <figure class="feature-shot">
+        <a href="images/screenshots/find-in-files.webp?v=20261204a" target="_blank" rel="noopener"><img src="images/screenshots/find-in-files.webp?v=20261204a" alt="Find in Files searching Everywhere: matches from Documents and from files on disk, with a preview pane" width="1600" height="1000" loading="lazy" decoding="async"></a>
+        <figcaption><strong>Find in Files.</strong> Search everywhere, all Documents or one category, or all Files or one top-level folder.</figcaption>
+      </figure>
+    </div>
+
+    <p class="feature-note">Code you run, whether a file, a code block or the terminal, runs with your own rights on your computer; it is not sandboxed. Jacarium asks first: each Files folder asks once before anything in it runs, the first run of a code block shows the code, the interpreter and the folder, and documents shared with you always ask. More in the <a href="https://github.com/jacarium/jacarium/blob/v4.6.0/docs/DESKTOP.md" target="_blank" rel="noopener">desktop guide</a>.</p>
+  </div>
+</section>
+
+<section id="accessibility" class="feature" aria-labelledby="a11y-title">
+  <div class="container reveal">
+    <div class="feature-head">
+      <div class="feature-intro">
         <p class="eyebrow">Accessibility</p>
         <h2 class="section-title" id="a11y-title">Reading aids for every reader.</h2>
         <p class="lead">It started with a colleague who found the documents too cluttered to read. Settings &gt; Accessibility has a complete set of reading aids that work across the whole app: documents, chat, tasks, Kanban, Diagnostics reports, dialogs and Settings itself.</p>
       </div>
-      <figure class="a11y-shot a11y-lead">
+      <figure class="feature-shot feature-lead">
         <a href="images/screenshots/a11y-settings.webp?v=20261112a" target="_blank" rel="noopener"><img src="images/screenshots/a11y-settings.webp?v=20261112a" alt="Settings &gt; Accessibility: the ready-made profiles and the reading aids" width="2880" height="1800" loading="lazy" decoding="async"></a>
         <figcaption>Ready-made profiles at the top of Settings &gt; Accessibility, one click each. Change anything afterwards; Default puts it all back.</figcaption>
       </figure>
     </div>
 
-    <div class="a11y-grid">
-      <figure class="a11y-shot">
+    <div class="feature-grid">
+      <figure class="feature-shot">
         <a href="images/screenshots/a11y-dyslexia.webp?v=20261112a" target="_blank" rel="noopener"><img src="images/screenshots/a11y-dyslexia.webp?v=20261112a" alt="A runbook in Preview with the Dyslexia friendly profile: Lexend, wider letters and words, a 70-character column and the reading ruler highlighting one line" width="2880" height="1800" loading="lazy" decoding="async"></a>
         <figcaption><strong>Dyslexia friendly.</strong> Lexend, wider letters and words, a 70-character column and a one-line reading ruler.</figcaption>
       </figure>
-      <figure class="a11y-shot">
+      <figure class="feature-shot">
         <a href="images/screenshots/a11y-low-vision.webp?v=20261112a" target="_blank" rel="noopener"><img src="images/screenshots/a11y-low-vision.webp?v=20261112a" alt="The same runbook with the Low vision profile: text at 150 %, the interface scaled too, high contrast, Atkinson Hyperlegible, links underlined" width="2880" height="1800" loading="lazy" decoding="async"></a>
         <figcaption><strong>Low vision.</strong> Text at 150 % with the interface scaled too, high contrast, Atkinson Hyperlegible and underlined links.</figcaption>
       </figure>
-      <figure class="a11y-shot">
+      <figure class="feature-shot">
         <a href="images/screenshots/a11y-focus.webp?v=20261112a" target="_blank" rel="noopener"><img src="images/screenshots/a11y-focus.webp?v=20261112a" alt="The Focus profile: a three-line mask ruler over the runbook, colours toned down, images hidden" width="2880" height="1800" loading="lazy" decoding="async"></a>
         <figcaption><strong>Focus.</strong> A three-line mask ruler, colours toned down and images hidden.</figcaption>
       </figure>
     </div>
 
 
-    <p class="a11y-note">Jacarium is designed to support WCAG 2.2 success criteria such as 1.4.1 Use of Color, 1.4.3 Contrast (Minimum), 1.4.4 Resize Text, 1.4.8 Visual Presentation, 1.4.12 Text Spacing and 2.3.3 Animation from Interactions. It has not been audited for conformance; if something is in your way, please <a href="https://github.com/jacarium/jacarium/issues" target="_blank" rel="noopener">open an issue</a>.</p>
+    <p class="feature-note">Jacarium is designed to support WCAG 2.2 success criteria such as 1.4.1 Use of Color, 1.4.3 Contrast (Minimum), 1.4.4 Resize Text, 1.4.8 Visual Presentation, 1.4.12 Text Spacing and 2.3.3 Animation from Interactions. It has not been audited for conformance; if something is in your way, please <a href="https://github.com/jacarium/jacarium/issues" target="_blank" rel="noopener">open an issue</a>.</p>
   </div>
 </section>
 
