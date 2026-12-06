@@ -142,6 +142,22 @@ jacarium-server restore &lt;file&gt;       # puts a backup back; the present sta
         </div>
       </details>
 
+      <details class="faq-item" id="update-from-before-4-8">
+        <summary>
+          <span>I run 4.6 or older. What do I have to do for 4.8.0?</span>
+          <svg class="faq-chev" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"></path></svg>
+        </summary>
+        <div class="faq-body">
+          <p>Nothing has to be changed: your data, accounts, address and certificate stay, and nobody has to sign in again.</p>
+          <p>Get the 4.8.0 <code>jacarium-server</code> (step 1 of the <a href="#quick-start">quick start</a>; an earlier build won't do), then once:</p>
+<pre class="code"><code>jacarium-server adopt      # takes your existing container over; makes a backup first
+jacarium-server update     # and from then on, to update</code></pre>
+          <p>Behind your own reverse proxy: if the Run panel then says “Live connection blocked”, tell Jacarium its address with <code>jacarium-server config --public-url https://jacarium.example.com</code>.</p>
+          <p>Everything new (Files and running code on the server, a disk of its own for Files, <code>--public-url</code>) is off until you turn it on. The desktop app updates as always.</p>
+          <p>Each step, other kinds of install, and going back: <a href="https://github.com/jacarium/jacarium/blob/main/docs/SELF_HOSTING.md#updating-from-a-version-before-480" target="_blank" rel="noopener">Updating from a version before 4.8.0</a>.</p>
+        </div>
+      </details>
+
       <details class="faq-item" id="reach-from-network">
         <summary>
           <span>Why can't I reach Jacarium by its IP address?</span>
