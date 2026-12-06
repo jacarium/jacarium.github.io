@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/tokens.css?v=20261027c">
-<link rel="stylesheet" href="css/site.css?v=20261206c">
+<link rel="stylesheet" href="css/site.css?v=20261206d">
 <!-- Seasonal theme: set THEME in js/theme.js --><script src="js/theme.js?v=20261103a"></script>
 <script>document.documentElement.classList.add('js');</script>
 <script type="module" src="js/jacaranda-tree.js?v=20261027c"></script>
@@ -372,11 +372,11 @@ sudo dnf install jacarium</code></pre>
           </div>
           <p data-note="linux"><strong>Linux:</strong> Make the AppImage executable (<code>chmod +x</code>) and run it, or install the package: <code>sudo apt install ./jacarium_*.deb</code> (Debian, Ubuntu) or <code>sudo dnf install ./jacarium-*.rpm</code> (Fedora, RHEL). Needs a recent distribution: Ubuntu 24.04, Debian 13, Fedora 40, RHEL 10 or newer.</p>
         </div>
-        <details class="by-hand" id="backup-desktop">
+        <details class="collapse" id="backup-desktop">
           <summary>How to take a backup</summary>
             <p>Export your database from <strong>Application Settings › General › Database › Export Database</strong>.</p>
         </details>
-        <details class="by-hand" id="update-desktop">
+        <details class="collapse" id="update-desktop">
           <summary>How to update to the latest version</summary>
             <p>Before you update, <a href="#backup-desktop" data-open>take a backup</a>, just in case.</p>
             <p>Quit Jacarium and download the new version from <a href="https://github.com/jacarium/jacarium/releases/latest" target="_blank" rel="noopener">the latest release</a>, then:</p>
@@ -393,7 +393,7 @@ sudo dnf install jacarium</code></pre>
       <div class="path">
         <h3 class="path-title">Self-hosted</h3>
         <ol class="steps">
-          <li>Run the container on your server, such as a Raspberry Pi.</li>
+          <li>Install it on your server, such as a Raspberry Pi.</li>
           <li>Open it in your web browser.</li>
           <li>Write your first note.</li>
         </ol>
