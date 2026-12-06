@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/tokens.css?v=20261027c">
-<link rel="stylesheet" href="css/site.css?v=20261204a">
+<link rel="stylesheet" href="css/site.css?v=20261206c">
 <!-- Seasonal theme: set THEME in js/theme.js --><script src="js/theme.js?v=20261103a"></script>
 <script>document.documentElement.classList.add('js');</script>
 <script type="module" src="js/jacaranda-tree.js?v=20261027c"></script>
@@ -35,10 +35,11 @@
   </a>
   <nav aria-label="Main" class="site-nav">
     <a href="security.html" class="nav-link">Security</a>
+    <a href="#notes" class="nav-link">Notes</a>
     <a href="#files" class="nav-link">Files</a>
     <a href="#accessibility" class="nav-link">Accessibility</a>
     <a href="#privacy" class="nav-link">Privacy</a>
-    <a href="faq.html" class="nav-link">FAQ</a>
+    <a href="self-hosted.html" class="nav-link">Self-hosted</a>
     <a href="#get-started" class="btn btn-primary btn-sm">Get started</a>
   </nav>
 </header>
@@ -84,6 +85,9 @@
           <div class="slide" data-caption="Source on the left, a rendered document on the right: two panes, each with its own preview.">
             <img src="images/screenshots/02-documents-split.webp?v=20261204a" alt="Split view with a runbook's Markdown source next to a rendered architecture document" width="1600" height="1000" decoding="async">
           </div>
+          <div class="slide" data-caption="Open a folder from your computer beside your documents and run its scripts in the Run panel. In the desktop app, or on a self-hosted server whose administrator turned it on.">
+            <img src="images/screenshots/files-code-run.webp?v=20261204a" alt="A Python script from the Files folder open in the code editor, with its output in the Run panel below and the interpreter shown in the status bar" width="1600" height="1000" decoding="async">
+          </div>
           <div class="slide" data-caption="Your Taskwarrior tasks with projects, priorities, due dates and urgency. Start a timer, annotate, filter.">
             <img src="images/screenshots/05-tasks.webp?v=20261204a" alt="Taskwarrior tasks with projects, priorities and due dates" width="1600" height="1000" decoding="async">
           </div>
@@ -95,6 +99,9 @@
           </div>
           <div class="slide" data-caption="Ask Robin about a stuck rollout and get commands you can paste, with the provider you choose, including local models.">
             <img src="images/screenshots/07-robin-chat.webp?v=20261204a" alt="Robin AI chat debugging a stuck Kubernetes rollout" width="1600" height="1000" decoding="async">
+          </div>
+          <div class="slide" data-caption="Reading aids for every reader: ready-made profiles for dyslexia, low vision, focus and colour vision, saved on your device only.">
+            <img src="images/screenshots/a11y-settings.webp?v=20261112a" alt="Settings &gt; Accessibility: the ready-made profiles and the reading aids" width="2880" height="1800" decoding="async">
           </div>
         </div>
         <div class="frame-foot">
@@ -211,6 +218,34 @@
   </div>
 </section>
 
+<section id="notes" class="feature" aria-labelledby="notes-title">
+  <div class="container reveal">
+    <div class="feature-head">
+      <div class="feature-intro">
+        <p class="eyebrow">Notes</p>
+        <h2 class="section-title" id="notes-title">Your notes and runbooks, in Markdown.</h2>
+        <p class="lead">Write notes and runbooks in Markdown, with templates, diagrams, GitHub-style callouts and links between documents that survive renames. Work on them together in real time, and export them to Markdown, ZIP, JSON or PDF.</p>
+        <p class="feature-aside">Works offline by default. PDF export is in the desktop app.</p>
+      </div>
+      <figure class="feature-shot feature-lead">
+        <a href="images/screenshots/01-documents.webp?v=20261204a" target="_blank" rel="noopener"><img src="images/screenshots/01-documents.webp?v=20261204a" alt="Documents view with a Kubernetes upgrade runbook open" width="1600" height="1000" loading="lazy" decoding="async"></a>
+        <figcaption><strong>Documents.</strong> Runbooks, incident reviews and checklists in categories, with code, tables and checklists.</figcaption>
+      </figure>
+    </div>
+
+    <div class="feature-grid feature-grid-notes">
+      <figure class="feature-shot">
+        <a href="images/screenshots/02-documents-split.webp?v=20261204a" target="_blank" rel="noopener"><img src="images/screenshots/02-documents-split.webp?v=20261204a" alt="Split view with a runbook's Markdown source next to a rendered architecture document" width="1600" height="1000" loading="lazy" decoding="async"></a>
+        <figcaption><strong>Side by side.</strong> Preview a document beside its editor, or keep two documents open in two panes. Very large documents, up to about two million lines, stay usable.</figcaption>
+      </figure>
+      <figure class="feature-shot feature-shot-phone">
+        <a href="images/screenshots/phone-documents.webp?v=20261204a" target="_blank" rel="noopener"><img src="images/screenshots/phone-documents.webp?v=20261204a" alt="Runbook open in the reader on a phone" width="786" height="1704" loading="lazy" decoding="async"></a>
+        <figcaption><strong>On a phone.</strong> Open a self-hosted Jacarium in your phone's browser and read a runbook on the go.</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
 <section id="files" class="feature" aria-labelledby="files-title">
   <div class="container reveal">
     <div class="feature-head">
@@ -218,7 +253,7 @@
         <p class="eyebrow">Files and running code</p>
         <h2 class="section-title" id="files-title">Your files, and the code in them.</h2>
         <p class="lead">Pick a folder on your computer and it appears in the sidebar beside Documents and Templates. Open any text or code file with syntax highlighting for 143 languages, completion and a language picker, and run it without leaving the app. Images, PDFs and audio open in their own viewers.</p>
-        <p class="feature-aside">In the desktop app only (macOS, Linux and Windows), not in the browser or on a phone. Files stays on your computer and is not synced; Documents keep syncing as before.</p>
+        <p class="feature-aside">In the desktop app (macOS, Linux and Windows), and in the browser on a self-hosted server whose administrator turned it on. Off by default; not on a phone. Files stays on your computer and is not synced; Documents keep syncing as before.</p>
       </div>
       <figure class="feature-shot feature-lead">
         <a href="images/screenshots/files-code-run.webp?v=20261204a" target="_blank" rel="noopener"><img src="images/screenshots/files-code-run.webp?v=20261204a" alt="A Python script from the Files folder open in the code editor, with its output in the Run panel below and the interpreter shown in the status bar" width="1600" height="1000" loading="lazy" decoding="async"></a>
@@ -337,6 +372,23 @@ sudo dnf install jacarium</code></pre>
           </div>
           <p data-note="linux"><strong>Linux:</strong> Make the AppImage executable (<code>chmod +x</code>) and run it, or install the package: <code>sudo apt install ./jacarium_*.deb</code> (Debian, Ubuntu) or <code>sudo dnf install ./jacarium-*.rpm</code> (Fedora, RHEL). Needs a recent distribution: Ubuntu 24.04, Debian 13, Fedora 40, RHEL 10 or newer.</p>
         </div>
+        <details class="by-hand" id="backup-desktop">
+          <summary>How to take a backup</summary>
+            <p>Export your database from <strong>Application Settings › General › Database › Export Database</strong>.</p>
+        </details>
+        <details class="by-hand" id="update-desktop">
+          <summary>How to update to the latest version</summary>
+            <p>Before you update, <a href="#backup-desktop" data-open>take a backup</a>, just in case.</p>
+            <p>Quit Jacarium and download the new version from <a href="https://github.com/jacarium/jacarium/releases/latest" target="_blank" rel="noopener">the latest release</a>, then:</p>
+            <ul>
+            <li><strong>macOS:</strong> open the <code>.dmg</code>, drag Jacarium to Applications and choose Replace.</li>
+            <li><strong>AppImage:</strong> replace the old file with the new one, then <code>chmod +x Jacarium-*.AppImage</code>.</li>
+            <li><strong>.deb:</strong> <code>sudo apt install ./jacarium_&lt;version&gt;_amd64.deb</code> (or <code>_arm64</code>).</li>
+            <li><strong>Fedora / RHEL (dnf):</strong> no download needed, run <code>sudo dnf upgrade --refresh jacarium</code>.</li>
+            <li><strong>.rpm:</strong> <code>sudo dnf install ./jacarium-&lt;version&gt;.x86_64.rpm</code> (or <code>.aarch64</code>).</li>
+            </ul>
+            <p>Your documents and settings stay where they are.</p>
+        </details>
       </div>
       <div class="path">
         <h3 class="path-title">Self-hosted</h3>
@@ -345,21 +397,11 @@ sudo dnf install jacarium</code></pre>
           <li>Open it in your web browser.</li>
           <li>Write your first note.</li>
         </ol>
-        <a href="https://quay.io/repository/zerodayz/jacarium" class="btn btn-primary" target="_blank" rel="noopener">Container image</a>
+        <a href="self-hosted.html" class="btn btn-primary">Install on your server</a>
         <div class="path-detail">
           <p>Image: <a href="https://quay.io/repository/zerodayz/jacarium" target="_blank" rel="noopener"><code>quay.io/zerodayz/jacarium</code></a> (amd64 and arm64, e.g. a Raspberry Pi 4/5 with a 64-bit OS).</p>
-          <h4>Quick start</h4>
-<pre class="code"><code>mkdir -p ~/.config/jacarium/server/data
-
-IP=$(hostname -I | awk '{print $1}')
-
-podman run -d --name jacarium --hostname jacarium --restart unless-stopped -p "$IP:8443:8443" -e TLS_SAN="IP:$IP" -v ~/.config/jacarium/server/data:/data:Z,U quay.io/zerodayz/jacarium:latest
-
-# Get the one-time setup code for the first account
-podman logs jacarium</code></pre>
-          <p>This machine only: use <code>-p 127.0.0.1:8443:8443</code> and drop <code>TLS_SAN</code>.</p>
-          <p>Then open <code>https://&lt;IP&gt;:8443</code> (<code>echo $IP</code> shows the address) and create the first account with the setup code. The certificate is self-signed, so your browser warns once.</p>
-          <p><a href="https://github.com/jacarium/jacarium/blob/main/docs/SELF_HOSTING.md" target="_blank" rel="noopener">Docker, sharing on your network, updates and backups</a></p>
+          <p>One command, <code>jacarium-server</code>, installs it: it asks for the address and the port, pulls the signed release image and checks it, and starts Jacarium so it survives a reboot. It updates, backs up and restores it too.</p>
+          <p><a href="self-hosted.html">Quick start, reverse proxy, Files on a server and more</a></p>
         </div>
       </div>
     </div>
@@ -430,5 +472,12 @@ podman logs jacarium</code></pre>
 </footer>
 
 </div>
+<script>
+  // Links to a collapsed answer (index.html#backup-desktop) open it.
+  const openDetails = (id) => { const el = id && document.getElementById(id); if (el && el.tagName === 'DETAILS') el.open = true; };
+  openDetails(location.hash.slice(1));
+  addEventListener('hashchange', () => openDetails(location.hash.slice(1)));
+  document.querySelectorAll('a[data-open]').forEach((a) => a.addEventListener('click', () => openDetails(a.getAttribute('href').slice(1))));
+</script>
 </body>
 </html>

@@ -312,3 +312,40 @@ pre.code code { padding: 0; background: none; color: var(--text); overflow-wrap:
 .feature-note { margin: 32px 0 0; max-width: 820px; font-size: 14px; line-height: 1.6; color: var(--text-faint); }
 .feature-aside { margin: 20px 0 0; font-size: 15px; line-height: 1.6; color: var(--text-faint); }
 .feature-grid-2 { grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 32px 24px; }
+
+/* ---------- Collapsed "by hand" alternatives (self-hosting) ---------- */
+.by-hand { width: 100%; margin: 4px 0 14px; padding: 0 16px; border-radius: 12px; box-shadow: inset 0 0 0 1px var(--line); }
+.by-hand[open] { padding-bottom: 14px; }
+.by-hand summary { padding: 12px 0; cursor: pointer; font-size: 14px; font-weight: 600; color: var(--violet-200); }
+.by-hand summary:focus-visible { outline: 3px solid var(--violet-200); outline-offset: 2px; border-radius: 6px; }
+.by-hand > :last-child { margin-bottom: 0; }
+.path-list { margin: 0 0 12px; padding-left: 20px; }
+.path-list li { margin-bottom: 6px; }
+/* Notes: a 16:10 screenshot beside a phone one, at the same height (1.6 : 0.46). */
+.feature-grid-notes { grid-template-columns: 3.48fr 1fr; align-items: start; }
+.feature-shot-phone a { border-radius: 20px; }
+@media (max-width: 700px) {
+  .feature-grid-notes { grid-template-columns: 1fr; }
+  .feature-shot-phone { max-width: 260px; }
+}
+
+/* ---------- Self-hosted page ---------- */
+.sh-intro { margin: 0 0 14px; font-size: 16px; line-height: 1.6; color: var(--text-muted); }
+.sh-steps { margin: 0; padding: 0; list-style: none; counter-reset: sh; display: flex; flex-direction: column; gap: 12px; }
+.sh-steps > li { counter-increment: sh; }
+.sh-steps h3::before { content: '0' counter(sh); margin-right: 14px; font-size: 13px; color: var(--violet-200); }
+.sh-steps p { margin: 12px 0 0; }
+.sh-page .sec-card p { margin: 0; }
+.sh-page .sec-card p + p { margin-top: 12px; }
+.sh-page .faq-group { scroll-margin-top: 24px; }
+.sh-page .faq-group + .faq-group, .sh-page .sec-verify { margin-top: 40px; }
+.sh-tag { margin-left: 6px; padding: 2px 8px; border-radius: var(--radius-pill); background: var(--bg-raised); font-size: 12px; font-weight: 600; color: var(--violet-200); vertical-align: middle; }
+.sh-page .sec-card ul + p { margin-top: 12px; }
+.sh-page .by-hand p { margin: 12px 0 0; font-size: 15px; line-height: 1.6; color: var(--text-muted); }
+/* Desktop card: the backup and update answers, in the card's small text. */
+.path > .by-hand { margin: 0; font-size: 14px; line-height: 1.6; color: var(--text-muted); }
+.path > .by-hand + .by-hand { margin-top: -10px; }
+.path > .by-hand p { margin: 0 0 10px; }
+.path > .by-hand ul { margin: 0 0 10px; padding-left: 20px; }
+.path > .by-hand li { margin-bottom: 4px; }
+.path > .by-hand strong { color: var(--text); font-weight: 600; }
